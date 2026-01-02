@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>卓越活动策划 | 一站式场地与活动服务</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="flex justify-between items-center px-10 py-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="text-2xl font-bold tracking-tighter text-gold-600">EVENT PRO</div>
+        <ul class="hidden md:flex space-x-8 font-medium">
+            <li><a href="#" class="hover:text-blue-600 transition">租赁场地</a></li>
+            <li><a href="#" class="hover:text-blue-600 transition">专业服务</a></li>
+            <li><a href="#" class="hover:text-blue-600 transition">精彩案例</a></li>
+        </ul>
+        <a href="#contact" class="bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition">立即咨询</a>
+    </nav>
+
+    <header class="hero-bg h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">打造您的完美活动</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-200">
+                从场地租赁到摄影、餐饮、音响全案策划，我们让每一个瞬间都值得铭记。
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-white text-black px-10 py-4 rounded-lg font-bold text-lg">浏览场地</button>
+                <button class="border-2 border-white text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-black transition">查看服务</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-20 px-10 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-16">我们的核心服务</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+            <div class="p-8 border rounded-xl hover:shadow-xl transition">
+                <div class="text-4xl mb-4">📸</div>
+                <h3 class="text-xl font-bold mb-2">专业摄影</h3>
+                <p class="text-gray-600">记录每一个感人瞬间，提供电影级摄像与后期剪辑。</p>
+            </div>
+            <div class="p-8 border rounded-xl hover:shadow-xl transition">
+                <div class="text-4xl mb-4">🍽️</div>
+                <h3 class="text-xl font-bold mb-2">高端餐饮</h3>
+                <p class="text-gray-600">定制化菜单，从精致茶歇到豪华晚宴一应俱全。</p>
+            </div>
+            <div class="p-8 border rounded-xl hover:shadow-xl transition">
+                <div class="text-4xl mb-4">🎸</div>
+                <h3 class="text-xl font-bold mb-2">乐队与主持</h3>
+                <p class="text-gray-600">金牌主持人与专业现场乐队，点燃活动现场氛围。</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
